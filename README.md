@@ -7,7 +7,7 @@ Empenhado em adquirir cada vez mais conhecimento na area!
 
 - 🌱 **Aprendendo no momento:** JavaScript e Html pela EBAC, e Java na uiversidade (UNIFIMES)
 - 🎯 **Objetivo para 2025:** Ingressar na area.
-- 📫 **Como me encontrar:** [Pedrohblack@gmail.com](pedrohblack534@gmail.com)
+- 📫 **Como me encontrar:** Pedrohblack@gmail.com
 
 ### 🛠 Tecnologias e Ferramentas
 
