@@ -1,10 +1,38 @@
-## Olá👋
+# Olá, eu sou o Pedro Alves! 👋
 
-## Sobre o Pedro
-Estudante de Sistemas de informação pela UNIFIMES
-Estudante de JavaScript pela EBAC
-Ex-estudante de desenvolvimento WEB e MOBILE pela EFG
+### Sobre Mim
 
-### Detalhes
+💻 **Desenvolvedor Junior | Estudante de Análise e Desenvolvimento de Sistemas**  
+Empenhado em adquiri cada vez mais conhecimento na area!
 
-[![Anurag's GitHub stats](httpsgithub-readme-stats.vercel.appapiusername=pedrogithub1406&show_icons=true&theme=dark)](httpsgithub.comanuraghazragithub-readme-stats)
+- 🌱 **Aprendendo no momento:** JavaScript e Html pela EBAC, e Java na uiversidade (UNIFIMES)
+- 🎯 **Objetivo para 2025:** Ingressar na area.
+- 📫 **Como me encontrar:** [Pedrohblack@gmail.com](pedrohblack534@gmail.com)
+
+### 🛠 Tecnologias e Ferramentas
+
+| Área           | Tecnologias                                                              |
+|----------------|--------------------------------------------------------------------------|
+| **Back-End**   | `Python`, `Java`, `C++`                                        |
+| **Front-End**    | `JavaScript`, `Html`                       |                                   
+
+### 📌 Projetos em Destaque
+
+Aqui estão alguns dos meus trabalhos mais legais:
+
+- **[Modulação de Sinais](https://github.com/Redxms/modulacao/blob/main/Modulação01%20(2).py)** » Trabalho envolvendo os conceitos e a implementação de modulação de sinais. `Python` 
+- **[Manipulação de Variáveis](https://github.com/seu-user/projeto-2)** » Código exemplificando a declaração e o uso de variáveis em programação. `JavaScript`,`Html` 
+- **[Lista De Exercicios](https://github.com/Redxms/Atividades_EFG)** » Solução para uma lista de atividades/exercícios, mostrando a aplicação de lógica de programação. `Python`
+
+### 📊 Estatísticas do GitHub
+
+![Suas estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=Redxms&show_icons=true&theme=default)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=Redxms&layout=compact)
+
+---
+
+<div align="center">
+Obrigado pela visita! Vamos nos conectar?<br/>
+<a href="https://www.linkedin.com/in/seu-perfil/">LinkedIn</a> •
+<a href="https://twitter.com/seu-perfil">Twitter</a>
+</div>
