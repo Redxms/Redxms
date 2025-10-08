@@ -33,6 +33,6 @@ Aqui estão alguns dos meus trabalhos mais legais:
 
 <div align="center">
 Obrigado pela visita! Vamos nos conectar?<br/>
-<a href="https://www.linkedin.com/in/seu-perfil/">LinkedIn</a> •
-<a href="https://twitter.com/seu-perfil">Twitter</a>
+<a href="[https://www.linkedin.com/in/seu-perfil/](https://www.linkedin.com/in/pedro-alves-7891792a1?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)">LinkedIn</a> •
+
 </div>
