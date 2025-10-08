@@ -3,7 +3,7 @@
 ### Sobre Mim
 
 💻 **Desenvolvedor Junior | Estudante de Análise e Desenvolvimento de Sistemas**  
-Empenhado em adquiri cada vez mais conhecimento na area!
+Empenhado em adquirir cada vez mais conhecimento na area!
 
 - 🌱 **Aprendendo no momento:** JavaScript e Html pela EBAC, e Java na uiversidade (UNIFIMES)
 - 🎯 **Objetivo para 2025:** Ingressar na area.
