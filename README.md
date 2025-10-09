@@ -13,8 +13,8 @@ Empenhado em adquirir cada vez mais conhecimento na area!
 
 | Área           | Tecnologias                                                              |
 |----------------|--------------------------------------------------------------------------|
-| **Back-End**   | `Python`, `Java`, `C++`                                        |
-| **Front-End**    | `JavaScript`, `Html`                       |                                   
+| **Back-End**   | `Python` `Java` `C++`                                        |
+| **Front-End**    | `JavaScript` `Html`                       |                                   
 
 ### 📌 Projetos em Destaque
 
