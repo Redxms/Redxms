@@ -21,7 +21,7 @@ Empenhado em adquirir cada vez mais conhecimento na area!
 Aqui estão alguns dos meus trabalhos mais legais:
 
 - **[Modulação de Sinais](https://github.com/Redxms/modulacao/blob/main/Modulação01%20(2).py)** » Trabalho envolvendo os conceitos e a implementação de modulação de sinais. `Python` 
-- **[Manipulação de Variáveis](https://github.com/seu-user/projeto-2)** » Código exemplificando a declaração e o uso de variáveis em programação. `JavaScript`,`Html` 
+- **[Manipulação de Variáveis](https://github.com/Redxms/Variavel)** » Código exemplificando a declaração e o uso de variáveis em programação. `JavaScript`,`Html` 
 - **[Lista De Exercicios](https://github.com/Redxms/Atividades_EFG)** » Solução para uma lista de atividades/exercícios, mostrando a aplicação de lógica de programação. `Python`
 
 ### 📊 Estatísticas do GitHub
@@ -31,8 +31,9 @@ Aqui estão alguns dos meus trabalhos mais legais:
 
 ---
 
+
 <div align="center">
 Obrigado pela visita! Vamos nos conectar?<br/>
-<a href="[https://www.linkedin.com/in/seu-perfil/](https://www.linkedin.com/in/pedro-alves-7891792a1?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)">LinkedIn</a> •
+<a href="https://www.linkedin.com/in/pedro-alves-7891792a1">LinkedIn</a> •
 
 </div>
