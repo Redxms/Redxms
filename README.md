@@ -6,7 +6,7 @@
 Empenhado em adquirir cada vez mais conhecimento na area!
 
 - 🌱 **Aprendendo no momento:** JavaScript e Html pela EBAC, Java na uiversidade (UNIFIMES) e C# pela Udemy
-- 🎯 **Objetivo para 2025:** Ingressar na area.
+- 🎯 **Objetivo para 2026:** Ingressar na area.
 - 📫 **Como me encontrar:** pedrohblack534@gmail.com
 
 ### 🛠 Tecnologias e Ferramentas
