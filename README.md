@@ -26,8 +26,8 @@ Aqui estão alguns dos meus trabalhos mais legais:
 
 ### 📊 Estatísticas do GitHub
 
-![Suas estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=Redxms&show_icons=true&theme=default)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=Redxms&layout=compact)
+![estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=Redxms&show_icons=true&theme=default)
+![Linguagens usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=Redxms&layout=compact)
 
 ---
 
